@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maison Dulce | A Taste of Heritage. A Touch of Luxury.</title>
+<meta name="description" content="Handcrafted desserts inspired by tradition. A luxury dessert boutique with Puerto Rican heritage.">
+<meta property="og:title" content="Maison Dulce">
+<meta property="og:description" content="A Taste of Heritage. A Touch of Luxury.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#642C3C">
+<link rel="icon" id="fav" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Lato:wght@300;400;700&family=Montserrat:wght@400;500;600&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--iv:#F7F0EB;--bu:#642C3C;--bl:#E8CFCF;--go:#C2A16B;--gd:#86652F;--es:#49332F;--wh:#fff;--f1:'Cormorant Garamond',Georgia,serif;--f2:'Playfair Display',Georgia,serif;--f3:'Lato',system-ui,sans-serif;--f4:'Montserrat',system-ui,sans-serif;--ln:rgba(194,161,107,.45)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--iv);color:var(--es);font:400 1rem/1.75 var(--f3);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--bu);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--bu);color:#fff;padding:10px 16px;z-index:99}.skip:focus{left:8px}
+h1,h2,h3{font-family:var(--f1);color:var(--bu);font-weight:500;line-height:1.08}
+h1{font-size:clamp(2.7rem,7vw,5rem)}h2{font-size:clamp(2.1rem,5vw,3.3rem)}h3{font-family:var(--f2);font-size:1.15rem;line-height:1.3}
+.w{max-width:1160px;margin:auto;padding:0 22px}.sec{padding:88px 0}.alt{background:var(--wh)}.ctr{text-align:center}
+.lab{font:500 .72rem var(--f4);letter-spacing:.18em;text-transform:uppercase;color:var(--gd)}
+.lead{font-size:1.1rem;max-width:56ch}.ctr .lead{margin-inline:auto}
+.btn{display:inline-block;font:500 .76rem var(--f4);letter-spacing:.16em;text-transform:uppercase;padding:15px 28px;border-radius:999px;border:1px solid var(--bu);background:var(--bu);color:#fff;transition:background .25s,color .25s,border-color .25s;text-align:center}
+.btn:hover{background:var(--es);border-color:var(--es)}.btn.o{background:transparent;color:var(--bu)}.btn.o:hover{background:var(--bu);color:#fff}.btn:disabled{opacity:.45;cursor:not-allowed}.btn.sm{padding:11px 20px}
+.bt{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.ann{background:var(--bu);color:var(--iv);text-align:center;font:500 .7rem var(--f4);letter-spacing:.14em;padding:10px 16px;text-transform:uppercase}
+.hd{position:sticky;top:0;z-index:40;background:rgba(247,240,235,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--ln)}
+.hb{display:flex;align-items:center;justify-content:space-between;height:76px;gap:14px}
+.logo svg{height:24px;width:auto}
+.nav{display:flex;gap:30px}.nav a{font:500 .72rem var(--f4);letter-spacing:.16em;text-transform:uppercase;padding:6px 0;border-bottom:1px solid transparent}.nav a:hover,.nav a.on{border-color:var(--go)}
+.ic{background:none;border:0;color:var(--bu);position:relative;width:44px;height:44px;display:grid;place-items:center}
+.ic svg{width:24px;height:24px}.cnt{position:absolute;top:3px;right:1px;background:var(--bu);color:#fff;font:600 .65rem var(--f4);min-width:18px;height:18px;border-radius:9px;display:grid;place-items:center;padding:0 4px}.cnt:empty{display:none}
+.bg{display:none}
+@media(max-width:860px){.bg{display:grid}.logo svg{height:20px}.nav{display:none;position:absolute;top:76px;left:0;right:0;background:var(--iv);flex-direction:column;gap:0;padding:8px 22px 20px;border-bottom:1px solid var(--ln)}.nav.open{display:flex}.nav a{padding:16px 0;border-bottom:1px solid var(--ln);font-size:.8rem}.sec{padding:64px 0}}
+.hero{padding:56px 0 80px}.hg{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero h1{margin:18px 0 22px}
+.arch{position:relative;aspect-ratio:4/5;border-radius:999px 999px 18px 18px;overflow:hidden}
+.archw{position:relative}.archw:before{content:"";position:absolute;inset:-14px;border:1px solid var(--go);border-radius:999px 999px 28px 28px;pointer-events:none}
+@media(max-width:860px){.hg{grid-template-columns:1fr;gap:44px}.hero{padding:36px 0 64px}.archw{max-width:380px;margin:0 14px}}
+.im{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--bl)}.arch .im{position:absolute;inset:0;aspect-ratio:auto}
+.im img,.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;color:#fff}.ph svg{width:30%;opacity:.9}.ph small{font:500 .62rem var(--f4);letter-spacing:.16em;text-transform:uppercase;opacity:.85;padding:0 12px;text-align:center}
+.g{display:grid;gap:26px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));margin-top:44px}
+.col{position:relative;display:block;background:var(--wh);border:1px solid var(--ln);border-radius:14px;overflow:hidden;transition:transform .3s,border-color .3s}.col:hover{transform:translateY(-4px);border-color:var(--go)}.col .im{aspect-ratio:3/4}
+.col div.t{padding:22px 22px 26px}.col p{font-size:.92rem;margin:8px 0 14px}
+.more{font:500 .7rem var(--f4);letter-spacing:.16em;text-transform:uppercase;color:var(--bu);border-bottom:1px solid var(--go);padding-bottom:3px}
+.pc{background:var(--wh);border:1px solid var(--ln);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.pc .im{display:block}.pc .b{padding:20px 20px 22px;display:flex;flex-direction:column;flex:1}.pc p{font-size:.9rem;margin:6px 0 12px;flex:1}
+.pr{font:500 1.05rem var(--f2);color:var(--bu)}.pr s{color:#8a7770;font-size:.85rem;margin-right:6px}
+.tag{position:absolute;top:12px;left:12px;background:var(--wh);color:var(--bu);font:600 .62rem var(--f4);letter-spacing:.12em;text-transform:uppercase;padding:6px 11px;border-radius:99px;z-index:2}.tag.s{background:var(--es);color:#fff}
+.av{font:500 .68rem var(--f4);letter-spacing:.1em;text-transform:uppercase;color:var(--gd);margin-bottom:12px}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}.chips a{font:500 .7rem var(--f4);letter-spacing:.12em;text-transform:uppercase;padding:11px 18px;border:1px solid var(--ln);border-radius:99px;background:var(--wh)}.chips a.on,.chips a:hover{background:var(--bu);color:#fff;border-color:var(--bu)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}.two .im{aspect-ratio:1/1;border-radius:14px}
+@media(max-width:860px){.two{grid-template-columns:1fr;gap:36px}}
+.two p+p{margin-top:16px}
+.sea{background:var(--bu);color:var(--iv);text-align:center;position:relative}.sea h2{color:var(--iv)}.sea .lab{color:var(--go)}.sea .box{border:1px solid var(--go);border-radius:14px;padding:56px 24px;outline:1px solid rgba(194,161,107,.35);outline-offset:-10px}
+.sea .chips{justify-content:center}.sea .chips span{font:500 .68rem var(--f4);letter-spacing:.12em;text-transform:uppercase;padding:9px 16px;border:1px solid rgba(194,161,107,.5);border-radius:99px}.sea .chips span.on{background:var(--go);color:var(--es);border-color:var(--go)}
+.sea .btn{background:var(--iv);color:var(--bu);border-color:var(--iv)}.sea .btn:hover{background:var(--go);border-color:var(--go);color:var(--es)}
+.fld{margin-bottom:18px}label{display:block;font:500 .7rem var(--f4);letter-spacing:.12em;text-transform:uppercase;margin-bottom:7px;color:var(--es)}
+input,select,textarea{width:100%;padding:13px 15px;border:1px solid #d8c8bc;border-radius:10px;background:#fff;font:400 1rem var(--f3);color:var(--es)}textarea{min-height:110px;resize:vertical}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}@media(max-width:600px){.f2{grid-template-columns:1fr}}
+.nl{display:flex;gap:10px;max-width:520px;margin:28px auto 0}.nl input{flex:1}@media(max-width:600px){.nl{flex-direction:column}}
+.note{margin-top:16px;padding:14px 16px;border-radius:10px;background:var(--bl);font-size:.92rem}.note:empty{display:none}.note.err{background:#f3d6d6}
+.form{background:var(--wh);border:1px solid var(--ln);border-radius:14px;padding:34px;margin-top:40px;max-width:760px}.ctr .form{margin-inline:auto;text-align:left}
+@media(max-width:600px){.form{padding:22px}}
+.pg{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}.pg .pim{border-radius:14px;overflow:hidden;border:1px solid var(--ln)}.pg h1{font-size:clamp(2.2rem,5vw,3.4rem);margin:8px 0 10px}.pg .pr{font-size:1.5rem;margin-bottom:14px}
+@media(max-width:860px){.pg{grid-template-columns:1fr;gap:30px}}
+.info{font-size:.9rem;border-top:1px solid var(--ln);margin-top:24px;padding-top:14px}.info p{margin-bottom:6px}
+.crumb{font:500 .7rem var(--f4);letter-spacing:.14em;text-transform:uppercase;color:var(--gd)}
+.mk{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:36px}.mk div{border-radius:14px;padding:34px 20px;display:grid;place-items:center;gap:14px;border:1px solid var(--ln);background:var(--iv);text-align:center}.mk .dk{background:var(--bu);color:var(--iv)}.mk svg{height:auto;max-height:150px}.mk small{font:500 .65rem var(--f4);letter-spacing:.14em;text-transform:uppercase}
+.ft{background:var(--es);color:#e9dcd3;padding:64px 0 28px;font-size:.92rem}.ft h4{font:500 .7rem var(--f4);letter-spacing:.16em;text-transform:uppercase;color:var(--go);margin-bottom:14px}.ft .fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px}.ft a{display:block;padding:4px 0}.ft a:hover{color:#fff}.ft svg{height:26px;width:auto;margin-bottom:14px}.ft .cp{border-top:1px solid rgba(194,161,107,.3);margin-top:40px;padding-top:20px;font-size:.8rem;opacity:.85}
+@media(max-width:860px){.ft .fg{grid-template-columns:1fr 1fr}}@media(max-width:520px){.ft .fg{grid-template-columns:1fr}}
+.ov{position:fixed;inset:0;background:rgba(73,51,47,.5);opacity:0;visibility:hidden;transition:.3s;z-index:55}.ov.open{opacity:1;visibility:visible}
+.dr{position:fixed;top:0;right:0;height:100%;width:min(450px,100%);background:#fff;transform:translateX(100%);visibility:hidden;transition:transform .35s,visibility .35s;z-index:60;display:flex;flex-direction:column}.dr.open{transform:none;visibility:visible}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:14px 22px;border-bottom:1px solid var(--ln)}.dh h2{font-size:1.8rem}
+.db{flex:1;overflow-y:auto;padding:18px 22px}.df{padding:18px 22px;border-top:1px solid var(--ln);background:var(--iv)}
+.ci{display:grid;grid-template-columns:64px 1fr;gap:14px;padding:16px 0;border-bottom:1px solid var(--ln)}.ci .im{aspect-ratio:1/1;border-radius:8px}.ci .ph small,.ci .ph svg{display:none}.ci h3{font-size:1rem}.ci p{font-size:.82rem;line-height:1.5}
+.qt{display:inline-flex;align-items:center;border:1px solid #d8c8bc;border-radius:99px;margin-top:8px}.qt button{width:36px;height:36px;border:0;background:none;font-size:1.1rem;color:var(--bu)}.qt span{min-width:24px;text-align:center;font-size:.9rem}
+.rm{background:none;border:0;color:var(--gd);font-size:.78rem;text-decoration:underline;margin-left:12px}
+.sub{display:flex;justify-content:space-between;font:500 1.1rem var(--f2);color:var(--bu);margin-bottom:6px}.sm{font-size:.8rem}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="ann" id="ann"></div>
+<header class="hd"><div class="w hb">
+<a class="logo" href="#/" id="logo" aria-label="Home"></a>
+<nav class="nav" id="nav" aria-label="Main"></nav>
+<div style="display:flex">
+<button class="ic" data-a="cart" aria-label="Open shopping cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 8h14l-1 12H6L5 8zM9 8V6a3 3 0 016 0v2"/></svg><span class="cnt" id="cnt"></span></button>
+<button class="ic bg" data-a="menu" aria-label="Open menu" aria-expanded="false" id="bgr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 8h16M4 16h16"/></svg></button>
+</div></div></header>
+<main id="main" tabindex="-1"></main>
+<footer class="ft" id="ft"></footer>
+<div class="ov" id="ov" data-a="close"></div>
+<aside class="dr" id="dr" aria-label="Shopping cart" role="dialog"></aside>
+
+<script>
+/* ============ EDIT THIS BLOCK: brand settings ============ */
+const B={
+ name:"Maison Dulce",
+ tag:"A Taste of Heritage. A Touch of Luxury.",
+ announce:"Sample announcement: new menu releases, seasonal specials and holiday ordering notices go here.",
+ email:"",      // your business email (needed for order and inquiry emails)
+ phone:"",      // your business phone
+ instagram:"",  // full link, e.g. https://instagram.com/yourname
+ tiktok:"",     // full link
+ area:"",       // service area or location
+ hours:"",      // business hours
+ heroImg:"",    // photo path, e.g. "images/hero.jpg"
+ storyImg:"",   // photo path for Our Story
+ noteFee:5,     // SAMPLE price for a personalized note
+ season:{on:"Christmas",h:"Seasonal Collection (sample)",d:"Highlight your current seasonal release here. Edit the text in the SEASON area of this file.",list:["Valentine's Day","Easter","Mother's Day","Summer","Halloween","Thanksgiving","Christmas"]}
+};
+/* Collections. Add, remove or reorder freely. */
+const C=[
+ {id:"classics",n:"The Classics",d:"Cookies, brownies, cupcakes, cheesecakes and cake pops. Timeless favorites, made with care.",h:0},
+ {id:"signature",n:"Signature Creations",d:"Dessert cups, mini cakes and specialty cakes with a contemporary touch.",h:1},
+ {id:"isla",n:"The Isla Collection",d:"Puerto Rican heritage in every bite: flan, tembleque, tres leches and more.",h:2},
+ {id:"celebration",n:"Celebration Collection",d:"Chocolate-covered strawberries, dessert boxes and treats for life's moments.",h:3}
+];
+/* Products. SAMPLE DATA: replace with your real menu.
+ id, n=name, c=collection id, d=description, p=base price, sale=sale price (optional), fl=flavors, sz=[label, price added, available(1/0)],
+ st="on" or "sold", on=false hides it, ft=1 featured, max=most per order, img=photo path, a=allergens, prep=prep time, store=storage */
+const P=[
+ {id:"cookie-box",n:"Signature Cookie Box",c:"classics",d:"Sample item. A box of freshly baked cookies. Replace with your real description.",p:18,fl:["Chocolate chip","Oatmeal raisin","Assorted"],sz:[["Box of 4",0,1],["Box of 6",6,1],["Box of 12",18,0]],st:"on",ft:1,max:10,img:"",a:"",prep:"",store:""},
+ {id:"brownies",n:"Fudge Brownie Square",c:"classics",d:"Sample item. Dense, rich brownies cut into elegant squares.",p:16,fl:["Classic","Walnut"],sz:[["Box of 4",0,1],["Box of 9",14,1]],st:"on",ft:0,max:10,img:"",a:"",prep:"",store:""},
+ {id:"cheesecake",n:"Cheesecake Slice",c:"classics",d:"Sample item. Creamy cheesecake with a buttery base.",p:9,sale:7.5,fl:["Plain","Strawberry","Guava"],sz:[["Single slice",0,1],["Box of 4",24,1]],st:"on",ft:1,max:8,img:"",a:"",prep:"",store:""},
+ {id:"dessert-cups",n:"Layered Dessert Cups",c:"signature",d:"Sample item. Individual cups layered with cake, cream and toppings.",p:8,fl:["Vanilla berry","Chocolate","Passion fruit"],sz:[["Single",0,1],["Set of 6",36,1]],st:"on",ft:1,max:12,img:"",a:"",prep:"",store:""},
+ {id:"mini-cake",n:"Petite Celebration Cake",c:"signature",d:"Sample item. A 4-inch cake for a small celebration.",p:34,fl:["Vanilla","Chocolate","Red velvet"],sz:[["4 inch",0,1],["6 inch",26,1]],st:"on",ft:0,max:4,img:"",a:"",prep:"",store:""},
+ {id:"flan",n:"Classic Flan",c:"isla",d:"Sample item. A silky caramel custard in the Puerto Rican tradition.",p:7,fl:["Vanilla","Coconut","Cheese"],sz:[["Single",0,1],["Family size",28,1]],st:"on",ft:1,max:6,img:"",a:"",prep:"",store:""},
+ {id:"tres-leches",n:"Tres Leches",c:"isla",d:"Sample item. A soft sponge soaked in three milks.",p:28,fl:["Classic","Coconut","Guava"],sz:[["Half pan",0,1],["Full pan",30,1]],st:"on",ft:1,max:3,img:"",a:"",prep:"",store:""},
+ {id:"tembleque",n:"Tembleque",c:"isla",d:"Sample item. A delicate coconut pudding finished with cinnamon.",p:6,fl:["Traditional"],sz:[["Single",0,1],["Set of 6",30,1]],st:"sold",ft:0,max:6,img:"",a:"",prep:"",store:""},
+ {id:"strawberries",n:"Chocolate-Covered Strawberries",c:"celebration",d:"Sample item. Fresh strawberries dipped in chocolate.",p:24,fl:["Dark chocolate","Milk chocolate","Assorted"],sz:[["Box of 6",0,1],["Box of 12",22,1]],st:"on",ft:1,max:6,img:"",a:"",prep:"",store:""},
+ {id:"dessert-box",n:"Celebration Dessert Box",c:"celebration",d:"Sample item. A curated box of assorted desserts for gifting.",p:45,fl:["Chef's selection"],sz:[["Small",0,1],["Large",35,1]],st:"on",ft:0,max:4,img:"",a:"",prep:"",store:""}
+];
+/* ============ end of settings ============ */
+
+const $=s=>document.querySelector(s),esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])),m=n=>"$"+(Number.isInteger(n)?n:n.toFixed(2));
+const ini=()=>B.name.split(/\s+/).map(w=>w[0]).join("").slice(0,2).toUpperCase();
+const SER="Cormorant Garamond,Georgia,serif";
+/* Three logos */
+const mono=(c="#642C3C",g="#C2A16B")=>`<svg viewBox="0 0 120 120" role="img" aria-label="${esc(B.name)} monogram"><circle cx="60" cy="60" r="56" fill="none" stroke="${g}" stroke-width="1.6"/><circle cx="60" cy="60" r="50" fill="none" stroke="${g}" stroke-width=".6"/><text x="60" y="74" text-anchor="middle" font-family="${SER}" font-size="46" font-weight="500" letter-spacing="1" fill="${c}">${ini()}</text></svg>`;
+const word=(c="#642C3C")=>`<svg viewBox="0 0 320 36" role="img" aria-label="${esc(B.name)}"><text x="160" y="27" text-anchor="middle" font-family="${SER}" font-size="28" font-weight="500" letter-spacing="7" fill="${c}">${esc(B.name.toUpperCase())}</text></svg>`;
+const emb=(c="#642C3C",g="#C2A16B",id="e")=>`<svg viewBox="0 0 220 220" role="img" aria-label="${esc(B.name)} emblem"><defs><path id="${id}t" d="M32 110a78 78 0 0 1 156 0"/><path id="${id}b" d="M22 110a88 88 0 0 0 176 0"/></defs><circle cx="110" cy="110" r="106" fill="none" stroke="${g}" stroke-width="1.6"/><circle cx="110" cy="110" r="100" fill="none" stroke="${g}" stroke-width=".6"/><circle cx="110" cy="110" r="68" fill="none" stroke="${g}" stroke-width=".6"/><text font-family="${SER}" font-size="17" font-weight="500" letter-spacing="5" fill="${c}"><textPath href="#${id}t" startOffset="50%" text-anchor="middle">${esc(B.name.toUpperCase())}</textPath></text><text font-family="Montserrat,Arial,sans-serif" font-size="9.5" font-weight="500" letter-spacing="3.5" fill="${c}"><textPath href="#${id}b" startOffset="50%" text-anchor="middle">DESSERT BOUTIQUE</textPath></text><path d="M16 105l5 5-5 5-5-5zM204 105l5 5-5 5-5-5z" fill="${g}"/><text x="110" y="122" text-anchor="middle" font-family="${SER}" font-size="58" font-weight="500" fill="${c}">${ini()}</text><path d="M86 138h48" stroke="${g}" stroke-width="1"/><path d="M110 146l3 3-3 3-3-3z" fill="${g}"/></svg>`;
+$("#fav").href="data:image/svg+xml,"+encodeURIComponent(mono());
+document.title=B.name+" | "+B.tag;
+
+/* Images with elegant placeholders */
+const HU=[["#E8CFCF","#642C3C"],["#F1E2CF","#C2A16B"],["#E8CFCF","#49332F"],["#F7F0EB","#86652F"]];
+function im(src,alt,h,label){if(src)return `<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy" onerror="this.remove()">`;const x=HU[(h||0)%4];return `<div class="ph" role="img" aria-label="${esc(alt)} (placeholder image)" style="background:linear-gradient(150deg,${x[0]},${x[1]})">${mono("#fff","rgba(255,255,255,.7)")}<small>${esc(label||alt)}</small></div>`}
+
+/* Cart */
+let cart=[];try{cart=JSON.parse(localStorage.getItem("md_cart")||"[]").filter(i=>P.find(p=>p.id===i.id))}catch(e){cart=[]}
+const save=()=>{try{localStorage.setItem("md_cart",JSON.stringify(cart))}catch(e){}const n=cart.reduce((a,i)=>a+i.q,0);$("#cnt").textContent=n||""};
+const unit=(p,si,note)=>(p.sale||p.p)+p.sz[si][1]+(note?B.noteFee:0);
+const live=()=>P.filter(p=>p.on!==false);
+const col=id=>C.find(c=>c.id===id)||{n:"",id};
+const stOf=p=>p.st==="sold"?"Sold out":"Available";
+function card(p){const from=(p.sale||p.p),sold=p.st==="sold";return `<article class="pc"><a class="im" href="#/p/${p.id}" aria-label="View ${esc(p.n)}">${sold?'<span class="tag s">Sold out</span>':p.sale?'<span class="tag">Sale</span>':''}${im(p.img,p.n,C.findIndex(c=>c.id===p.c))}</a><div class="b"><h3>${esc(p.n)}</h3><p>${esc(p.d)}</p><div class="pr">${p.sale?`<s>${m(p.p)}</s>`:''}From ${m(from)}</div><div class="av">${stOf(p)}</div><a class="btn o sm" href="#/p/${p.id}">View product</a></div></article>`}
+function colCard(c){return `<a class="col" href="#/shop/${c.id}"><div class="im">${im("",c.n,c.h,c.n)}</div><div class="t"><h3>${esc(c.n)}</h3><p>${esc(c.d)}</p><span class="more">Explore</span></div></a>`}
+
+/* Pages */
+function home(){const f=live().filter(p=>p.ft).slice(0,4),s=B.season;return `
+<section class="hero"><div class="w hg"><div><p class="lab">Luxury dessert boutique</p><h1>${esc(B.tag).replace(". ",".<br>")}</h1><p class="lead">Discover handcrafted desserts inspired by tradition, made to make every moment a little sweeter.</p><div class="bt"><a class="btn" href="#/shop">Explore Our Desserts</a><a class="btn o" href="#/custom">Custom Orders</a></div></div><div class="archw"><div class="arch"><div class="im">${im(B.heroImg,"Signature dessert",0,"Your hero photograph")}</div></div></div></div></section>
+<section class="sec alt"><div class="w ctr"><h2>Our Collections</h2><p class="lead">Four ways into the menu, from familiar favorites to the flavors of the island.</p><div class="g" style="text-align:left">${C.map(colCard).join("")}</div></div></section>
+<section class="sec"><div class="w"><div class="ctr"><h2>Featured Desserts</h2><p class="lead">Selected favorites. Sample items and prices for now.</p></div><div class="g">${f.map(card).join("")}</div><div class="ctr" style="margin-top:44px"><a class="btn o" href="#/shop">View the full shop</a></div></div></section>
+<section class="sec alt"><div class="w two"><div class="im">${im(B.storyImg,"Our story",1,"Your story photograph")}</div><div><h2>Family-inspired. Island-rooted.</h2><p style="margin-top:20px">${esc(B.name)} is a family-inspired dessert boutique built around the love of creating something sweet and sharing it with others.</p><p>Inspired by Puerto Rican heritage, cherished traditions and a passion for beautiful desserts, we bring together familiar flavors and modern creations.</p><div class="bt"><a class="btn o" href="#/story">Read our story</a></div></div></div></section>
+<section class="sec sea"><div class="w"><div class="box"><p class="lab">Seasonal feature</p><h2 style="margin:14px 0">${esc(s.h)}</h2><p class="lead" style="margin:auto">${esc(s.d)}</p><div class="chips">${s.list.map(x=>`<span class="${x===s.on?"on":""}">${esc(x)}</span>`).join("")}</div><div class="bt" style="justify-content:center"><a class="btn" href="#/shop">Shop the season</a></div></div></div></section>
+<section class="sec"><div class="w ctr"><h2>Stay in the loop</h2><p class="lead">Be the first to hear about new menus, seasonal releases and holiday ordering.</p><form class="nl" id="nlf" novalidate><label class="sr" for="nle" style="position:absolute;left:-999px">Email address</label><input id="nle" type="email" placeholder="Your email address" autocomplete="email" required><button class="btn" type="submit">Subscribe</button></form><div class="note" id="nln" role="status" style="max-width:520px;margin-inline:auto"></div></div></section>`}
+
+function shop(f){const list=live().filter(p=>!f||p.c===f);return `<section class="sec"><div class="w"><h1 style="font-size:clamp(2.4rem,6vw,4rem)">${f?esc(col(f).n):"The Shop"}</h1><p class="lead" style="margin-top:12px">${f?esc(col(f).d):"Every dessert is made to order. Sample items and prices shown."}</p><div class="chips"><a href="#/shop" class="${f?"":"on"}">All</a>${C.map(c=>`<a href="#/shop/${c.id}" class="${f===c.id?"on":""}">${esc(c.n)}</a>`).join("")}</div><div class="g">${list.map(card).join("")||'<p>No desserts in this collection yet.</p>'}</div></div></section>`}
+function collections(){return `<section class="sec"><div class="w ctr"><h1 style="font-size:clamp(2.4rem,6vw,4rem)">Collections</h1><p class="lead" style="margin-top:12px">Explore the menu by collection.</p><div class="g" style="text-align:left">${C.map(colCard).join("")}</div></div></section>`+C.map((c,i)=>`<section class="sec ${i%2?"":"alt"}"><div class="w"><h2>${esc(c.n)}</h2><p class="lead" style="margin-top:10px">${esc(c.d)}</p><div class="g">${live().filter(p=>p.c===c.id).map(card).join("")||"<p>Coming soon.</p>"}</div></div></section>`).join("")}
+
+function prod(id){const p=live().find(x=>x.id===id);if(!p)return nf();const sold=p.st==="sold",d0=Math.max(0,p.sz.findIndex(s=>s[2]));const rel=live().filter(x=>x.c===p.c&&x.id!==p.id).slice(0,3);
+return `<section class="sec"><div class="w"><p class="crumb"><a href="#/shop">Shop</a> / <a href="#/shop/${p.c}">${esc(col(p.c).n)}</a></p><div class="pg" style="margin-top:20px"><div class="pim"><div class="im">${im(p.img,p.n,C.findIndex(c=>c.id===p.c))}</div></div><div><h1>${esc(p.n)}</h1><div class="pr" id="pp"></div><p>${esc(p.d)}</p><div class="av" style="margin-top:12px">${stOf(p)}</div>
+<div class="fld"><label for="fl">Flavor</label><select id="fl">${p.fl.map(x=>`<option>${esc(x)}</option>`).join("")}</select></div>
+<div class="fld"><label for="sz">Size</label><select id="sz">${p.sz.map((s,i)=>`<option value="${i}" ${s[2]?"":"disabled"} ${i===d0?"selected":""}>${esc(s[0])}${s[2]?"":" (unavailable)"}${s[1]?` (+${m(s[1])})`:""}</option>`).join("")}</select></div>
+<div class="fld"><label><input type="checkbox" id="nt" style="width:auto;margin-right:8px">Add a personalized note (+${m(B.noteFee)} sample price)</label><input id="ntx" maxlength="60" placeholder="Message for the note (up to 60 characters)" style="display:none" aria-label="Personalized note text"></div>
+<div class="fld"><label for="qy">Quantity</label><input id="qy" type="number" min="1" max="${p.max||10}" value="1" style="max-width:110px"></div>
+<button class="btn" data-a="add" data-id="${p.id}" ${sold?"disabled":""}>${sold?"Sold out":"Add to cart"}</button><div class="note" id="pn" role="status"></div>
+<div class="info"><p><b>Preparation time:</b> ${esc(p.prep||"To be provided by Maison Dulce")}</p><p><b>Allergen information:</b> ${esc(p.a||"To be provided by Maison Dulce")}</p><p><b>Storage:</b> ${esc(p.store||"To be provided by Maison Dulce")}</p><p class="sm">Sample product and sample price for development.</p></div></div></div>
+${rel.length?`<h2 style="margin-top:80px">You may also like</h2><div class="g">${rel.map(card).join("")}</div>`:""}</div></section>`}
+
+function custom(){return `<section class="sec"><div class="w ctr"><h1 style="font-size:clamp(2.4rem,6vw,4rem)">Custom Orders</h1><p class="lead" style="margin-top:14px">Birthday cakes, dessert tables, wedding desserts, personalized dessert boxes and special requests. Tell us about your celebration and we'll take it from there.</p>
+<form class="form" id="cf" novalidate><div class="f2"><div class="fld"><label for="cn">Full name</label><input id="cn" required autocomplete="name"></div><div class="fld"><label for="ce">Email</label><input id="ce" type="email" required autocomplete="email"></div><div class="fld"><label for="cp">Phone</label><input id="cp" type="tel" required autocomplete="tel"></div><div class="fld"><label for="ct">Event type</label><select id="ct" required><option value="">Choose one</option><option>Birthday</option><option>Wedding</option><option>Dessert table</option><option>Party</option><option>Corporate event</option><option>Personalized dessert box</option><option>Other</option></select></div><div class="fld"><label for="cd">Desired dessert</label><input id="cd" required placeholder="e.g. two-tier cake, dessert cups"></div><div class="fld"><label for="cfl">Preferred flavor</label><input id="cfl"></div><div class="fld"><label for="cq">Quantity or servings</label><input id="cq" type="number" min="1" required></div><div class="fld"><label for="cdt">Desired date</label><input id="cdt" type="date" required></div></div>
+<div class="fld"><label for="cb">Budget range (optional)</label><input id="cb" placeholder="e.g. $100 to $200"></div><div class="fld"><label for="cnn">Additional notes</label><textarea id="cnn" placeholder="Colors, theme, allergies, delivery or pickup. You can attach inspiration photos in the email that opens."></textarea></div>
+<p class="sm" style="margin-bottom:18px"><b>Submitting a custom order request does not automatically confirm your order. All requests are reviewed before confirmation.</b></p><button class="btn" type="submit">Prepare my request</button><div class="note" id="cn2" role="status"></div></form></div></section>`}
+
+function story(){return `<section class="sec"><div class="w two"><div><h1 style="font-size:clamp(2.4rem,6vw,4rem)">Our Story</h1><p style="margin-top:22px">${esc(B.name)} is a family-inspired dessert boutique built around the love of creating something sweet and sharing it with others.</p><p>Inspired by Puerto Rican heritage, cherished traditions and a passion for beautiful desserts, we bring together familiar flavors and modern creations.</p><p>From timeless classics to traditional island-inspired treats, every creation is an opportunity to make an ordinary moment a little more special.</p></div><div class="im">${im(B.storyImg,"Our story",1,"Your story photograph")}</div></div></section>
+<section class="sec alt"><div class="w two"><div class="im">${im("","The Isla Collection",2,"The Isla Collection")}</div><div><h2>The Isla Collection</h2><p style="margin-top:20px">The Isla Collection celebrates Puerto Rican heritage through traditional desserts like flan, tembleque and tres leches.</p><p>Add your own words here about the family recipes and memories behind this collection.</p><div class="bt"><a class="btn o" href="#/shop/isla">Shop The Isla Collection</a></div></div></div></section>
+<section class="sec"><div class="w ctr"><h2>Brand marks</h2><p class="lead">Wordmark, monogram and emblem, built as editable vector artwork.</p><div class="mk"><div>${word()}<small>Wordmark</small></div><div>${mono()}<small>Monogram</small></div><div>${emb("#642C3C","#C2A16B","a")}<small>Emblem</small></div><div class="dk">${word("#F7F0EB")}<small>Wordmark on burgundy</small></div><div class="dk">${mono("#F7F0EB")}<small>Monogram on burgundy</small></div><div class="dk">${emb("#F7F0EB","#C2A16B","b")}<small>Emblem on burgundy</small></div></div></div></section>`}
+
+function contact(){const r=(l,v)=>`<p><b>${l}:</b> ${v?esc(v):"Not yet added"}</p>`;return `<section class="sec"><div class="w two" style="align-items:start"><div><h1 style="font-size:clamp(2.4rem,6vw,4rem)">Contact</h1><p class="lead" style="margin:16px 0 24px">Questions about an order or a celebration? Send a note.</p>${r("Email",B.email)}${r("Phone",B.phone)}${r("Instagram",B.instagram)}${r("TikTok",B.tiktok)}${r("Service area",B.area)}${r("Hours",B.hours)}</div><form class="form" id="kf" style="margin:0" novalidate><div class="fld"><label for="kn">Name</label><input id="kn" required></div><div class="fld"><label for="ke">Email</label><input id="ke" type="email" required></div><div class="fld"><label for="km">Message</label><textarea id="km" required></textarea></div><button class="btn" type="submit">Prepare message</button><div class="note" id="kt" role="status"></div></form></div></section>`}
+const nf=()=>`<section class="sec"><div class="w ctr"><h1>Page not found</h1><p class="lead" style="margin:14px auto 24px">That page isn't here. Head back to the shop.</p><a class="btn" href="#/shop">Go to the shop</a></div></section>`;
+
+/* Layout */
+const NAV=[["Home","#/"],["Shop","#/shop"],["Collections","#/collections"],["Custom Orders","#/custom"],["Our Story","#/story"],["Contact","#/contact"]];
+function chrome(){$("#ann").textContent=B.announce;$("#logo").innerHTML=word();
+const soc=(n,u)=>u?`<a href="${esc(u)}" target="_blank" rel="noopener">${n}</a>`:`<a>${n} (add link)</a>`;
+$("#ft").innerHTML=`<div class="w"><div class="fg"><div>${word("#F7F0EB")}<p>${esc(B.tag)}</p></div><div><h4>Explore</h4>${NAV.map(n=>`<a href="${n[1]}">${n[0]}</a>`).join("")}</div><div><h4>Connect</h4>${soc("Instagram",B.instagram)}${soc("TikTok",B.tiktok)}<a>${esc(B.email||"Email: add in settings")}</a><a>${esc(B.phone||"Phone: add in settings")}</a></div><div><h4>Policies</h4><a>Shipping and pickup (to be added)</a><a>Refunds (to be added)</a><a>Privacy (to be added)</a></div></div><div class="cp">&copy; ${new Date().getFullYear()} ${esc(B.name)}. Website under construction: sample products and prices. Orders are requests only and are not confirmed until ${esc(B.name)} replies.</div></div>`}
+function route(){const h=location.hash.replace(/^#\/?/,"").split("/"),a=h[0],b=h[1];let o,t="";
+if(!a)o=home();else if(a==="shop")o=shop(b);else if(a==="collections")o=collections();else if(a==="p")o=prod(b);else if(a==="custom")o=custom();else if(a==="story")o=story();else if(a==="contact")o=contact();else o=nf();
+$("#main").innerHTML=o;window.scrollTo(0,0);$("#nav").classList.remove("open");$("#bgr").setAttribute("aria-expanded","false");
+$("#nav").innerHTML=NAV.map(n=>`<a href="${n[1]}" class="${(n[1]==="#/"?!a:n[1].slice(2)===a||(a==="p"&&n[0]==="Shop"))?"on":""}">${n[0]}</a>`).join("");
+if(a==="p")pp();wire()}
+
+/* Product page behavior */
+function pp(){const p=P.find(x=>x.id===location.hash.split("/")[2]);if(!p)return;const f=()=>{const s=+$("#sz").value,n=$("#nt").checked;$("#ntx").style.display=n?"block":"none";$("#pp").innerHTML=(p.sale?`<s>${m(p.p)}</s>`:"")+m(unit(p,s,n))};["#sz","#nt"].forEach(i=>$(i).addEventListener("change",f));f()}
+/* Cart drawer */
+let view="cart";
+function drawer(){const d=$("#dr");const sub=cart.reduce((a,i)=>a+i.pr*i.q,0);
+if(view==="cart"){d.innerHTML=`<div class="dh"><h2>Your cart</h2><button class="ic" data-a="close" aria-label="Close cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="db">${cart.length?cart.map((i,x)=>{const p=P.find(q=>q.id===i.id);return `<div class="ci"><div class="im">${im(p.img,p.n,C.findIndex(c=>c.id===p.c))}</div><div><h3>${esc(p.n)}</h3><p>${esc(i.fl)} · ${esc(p.sz[i.si][0])}${i.note?`<br>Note: "${esc(i.note)}"`:""}<br>${m(i.pr)} each</p><div class="qt"><button data-a="dec" data-i="${x}" aria-label="Decrease quantity">&minus;</button><span>${i.q}</span><button data-a="inc" data-i="${x}" aria-label="Increase quantity">+</button></div><button class="rm" data-a="rm" data-i="${x}">Remove</button></div></div>`}).join(""):'<p style="padding:30px 0">Your cart is empty. Browse the shop to find something sweet.</p>'}</div><div class="df"><div class="sub"><span>Subtotal</span><span>${m(sub)}</span></div><p class="sm" style="margin-bottom:14px">Taxes and delivery fees are not configured yet and are not included.</p>${cart.length?'<button class="btn" style="width:100%" data-a="co">Continue to checkout</button>':'<a class="btn" style="width:100%" href="#/shop" data-a="close">Continue shopping</a>'}</div>`}
+else{d.innerHTML=`<div class="dh"><h2>Checkout</h2><button class="ic" data-a="back" aria-label="Back to cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 5l-7 7 7 7"/></svg></button></div><form class="db" id="chk" novalidate><p class="sm" style="margin-bottom:16px">Online payment is not active. This sends an order <b>request</b> by email; it is not paid or confirmed until ${esc(B.name)} replies.</p><div class="fld"><label for="xn">Full name</label><input id="xn" required></div><div class="fld"><label for="xe">Email</label><input id="xe" type="email" required></div><div class="fld"><label for="xp">Phone</label><input id="xp" type="tel" required></div><div class="fld"><label for="xm">Pickup or delivery</label><select id="xm"><option>Pickup</option><option>Delivery</option></select></div><div class="fld" id="xaw" style="display:none"><label for="xa">Delivery address</label><input id="xa"></div><div class="fld"><label for="xd">Requested date</label><input id="xd" type="date" required></div><div class="fld"><label for="xt">Requested time (optional)</label><input id="xt" type="time"></div><div class="fld"><label for="xo">Order notes</label><textarea id="xo"></textarea></div><div class="sub"><span>Subtotal</span><span>${m(sub)}</span></div><p class="sm">Taxes and fees: not configured yet.</p><button class="btn" style="width:100%;margin-top:14px" type="submit">Prepare order request</button><div class="note" id="xn2" role="status"></div></form>`;
+$("#xm").onchange=e=>$("#xaw").style.display=e.target.value==="Delivery"?"block":"none";
+$("#chk").onsubmit=e=>{e.preventDefault();const f=e.target,dl=$("#xm").value==="Delivery";if(dl)$("#xa").required=true;else $("#xa").required=false;if(!f.reportValidity())return;
+const L=cart.map(i=>{const p=P.find(q=>q.id===i.id);return `- ${i.q} x ${p.n} (${i.fl}, ${p.sz[i.si][0]}${i.note?`, note: ${i.note}`:""}) @ ${m(i.pr)}`}).join("\n");
+send($("#xn2"),"Order request",`Name: ${$("#xn").value}\nEmail: ${$("#xe").value}\nPhone: ${$("#xp").value}\nMethod: ${$("#xm").value}${dl?`\nAddress: ${$("#xa").value}`:""}\nDate: ${$("#xd").value} ${$("#xt").value}\nNotes: ${$("#xo").value}\n\nItems:\n${L}\n\nSubtotal: ${m(sub)} (taxes and fees not configured)`)}}}
+function open(v){view=v||"cart";drawer();$("#dr").classList.add("open");$("#ov").classList.add("open")}
+function close(){$("#dr").classList.remove("open");$("#ov").classList.remove("open")}
+/* Email hand-off: no backend, so we are honest about it */
+function send(el,subj,body){el.className="note";if(!B.email){el.classList.add("err");el.textContent="Email isn't set up yet. The site owner needs to add a business email in the settings at the top of index.html. Nothing was sent.";return}
+el.textContent="Your email app should open with this request ready to send. It is not submitted until you send the email, and nothing is confirmed until "+B.name+" replies.";location.href=`mailto:${B.email}?subject=${encodeURIComponent(B.name+": "+subj)}&body=${encodeURIComponent(body)}`}
+function wire(){const n=$("#nlf");if(n)n.onsubmit=e=>{e.preventDefault();const el=$("#nln");el.className="note";if(!$("#nle").checkValidity()||!$("#nle").value){el.classList.add("err");el.textContent="Enter a valid email address.";return}el.textContent="Thanks. Newsletter signups aren't connected yet, so this address was not saved."};
+const c=$("#cf");if(c){$("#cdt").min=new Date().toISOString().slice(0,10);c.onsubmit=e=>{e.preventDefault();const el=$("#cn2");if(!c.reportValidity()){el.className="note err";el.textContent="Please complete the highlighted fields.";return}const g=i=>$("#"+i).value;send(el,"Custom order request",`Name: ${g("cn")}\nEmail: ${g("ce")}\nPhone: ${g("cp")}\nEvent: ${g("ct")}\nDessert: ${g("cd")}\nFlavor: ${g("cfl")}\nQuantity: ${g("cq")}\nDate: ${g("cdt")}\nBudget: ${g("cb")}\nNotes: ${g("cnn")}`)}}
+const k=$("#kf");if(k)k.onsubmit=e=>{e.preventDefault();const el=$("#kt");if(!k.reportValidity()){el.className="note err";el.textContent="Please complete all fields.";return}send(el,"Website message",`Name: ${$("#kn").value}\nEmail: ${$("#ke").value}\n\n${$("#km").value}`)}}
+document.addEventListener("click",e=>{const t=e.target.closest("[data-a]");if(!t)return;const a=t.dataset.a,i=+t.dataset.i;
+if(a==="menu"){const o=$("#nav").classList.toggle("open");t.setAttribute("aria-expanded",o)}
+else if(a==="cart")open("cart");else if(a==="close")close();else if(a==="co")open("co");else if(a==="back")open("cart");
+else if(a==="inc"){const p=P.find(q=>q.id===cart[i].id);if(cart[i].q<(p.max||10))cart[i].q++;save();drawer()}
+else if(a==="dec"){cart[i].q>1?cart[i].q--:cart.splice(i,1);save();drawer()}
+else if(a==="rm"){cart.splice(i,1);save();drawer()}
+else if(a==="add"){const p=P.find(q=>q.id===t.dataset.id),si=+$("#sz").value,nt=$("#nt").checked,txt=nt?$("#ntx").value.trim():"",q=Math.max(1,Math.min(p.max||10,parseInt($("#qy").value)||1)),fl=$("#fl").value,pn=$("#pn");pn.className="note";
+if(p.st==="sold"||!p.sz[si][2]){pn.classList.add("err");pn.textContent="That combination isn't available.";return}
+if(nt&&!txt){pn.classList.add("err");pn.textContent="Type your note message or uncheck the personalized note.";return}
+const ex=cart.find(x=>x.id===p.id&&x.fl===fl&&x.si===si&&x.note===txt);if(ex)ex.q=Math.min(p.max||10,ex.q+q);else cart.push({id:p.id,fl,si,note:txt,q,pr:unit(p,si,nt)});save();pn.textContent="Added to your cart.";open("cart")}});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")close()});
+window.addEventListener("hashchange",route);
+chrome();save();route();
+</script>
+</body>
+</html>
